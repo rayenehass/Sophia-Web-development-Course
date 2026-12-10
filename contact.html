@@ -21,28 +21,53 @@
   <main>
     <h1>Contact Us</h1>
     <h2>Preorder or inquiry</h2>
-    <form>
-      <fieldset>
+   <form>
+    <fieldset>
         <legend>Request information</legend>
-        <p><label for="name">Name:</label>
-        <input type="text" id="name" name="name" required></p>
-        <p><label for="email">Email:</label>
-        <input type="email" id="email" name="email" required></p>
-        <p><label for="date">Pickup date:</label>
-        <input type="date" id="date" name="date"></p>
-        <p><label for="request">Request type:</label>
-        <select id="request" name="request" required>
-          <option value="">Select one</option>
-          <option value="preorder">Preorder</option>
-          <option value="question">General question</option>
-        </select></p>
-        <p><label for="details">Item details:</label>
-        <textarea id="details" name="details" required></textarea></p>
-        <p><label for="allergies">Allergy notes (optional):</label>
-        <textarea id="allergies" name="allergies"></textarea></p>
+
+        <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <span class="error" id="nameError"></span>
+        </p>
+
+        <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error" id="emailError"></span>
+        </p>
+
+        <p>
+            <label for="date">Pickup date:</label>
+            <input type="date" id="date" name="date">
+        </p>
+
+        <p>
+            <label for="request">Request type:</label>
+            <select id="request" name="request" required>
+                <option value="">Select one</option>
+                <option value="preorder">Preorder</option>
+                <option value="question">General question</option>
+            </select>
+            <span class="error" id="requestError"></span>
+        </p>
+
+        <p>
+            <label for="details">Item details:</label>
+            <textarea id="details" name="details" required></textarea>
+            <span class="error" id="detailsError"></span>
+        </p>
+
+        <p>
+            <label for="allergies">Allergy notes (optional):</label>
+            <textarea id="allergies" name="allergies"></textarea>
+        </p>
+
         <button type="submit">Submit</button>
-      </fieldset>
-    </form>
+
+        <p id="formStatus"></p>
+    </fieldset>
+</form>
     <h2>Location and hours</h2>
     <p>Main Street. Monday to Saturday, 7 am to 5 pm.</p>
   </main>
