@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products - North Star Bakery</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -20,6 +22,17 @@
   </header>
   <main>
   <h1>Our Products</h1>
+
+  <label for="categoryFilter">Filter products:</label>
+  <select id="categoryFilter">
+    <option value="All">All Products</option>
+    <option value="Breads">Breads</option>
+    <option value="Pastries">Pastries</option>
+    <option value="Cakes">Cakes</option>
+  </select>
+
+  <h2>My Favorites</h2>
+  <p id="favoritesList"></p>
 
   <div class="products">
     <section>
